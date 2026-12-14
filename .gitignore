@@ -1,0 +1,36 @@
+# File rahasia & konfigurasi lokal
+.env
+serviceAccountKey.json
+*firebase-adminsdk*.json
+google-services.json
+**/google-services.json
+firebase_options.dart
+**/firebase_options.dart
+*.jks
+*.keystore
+key.properties
+
+# Cache Python & log sementara
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.pytest_cache/
+runs/
+
+# Data runtime, database, dan foto lokal
+pengaturan_sistem.json
+riwayat_keamanan.db
+foto_riwayat/
+evaluasi_alarm_palsu/
+frame_uji/
+
+# Artefak build Flutter / Android
+app_keamanan/.dart_tool/
+app_keamanan/.flutter-plugins
+app_keamanan/.flutter-plugins-dependencies
+app_keamanan/build/
+app_keamanan/android/.gradle/
+app_keamanan/android/local.properties
+app_keamanan/android/app/debug/
+app_keamanan/android/app/release/
